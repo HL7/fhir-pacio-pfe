@@ -186,6 +186,7 @@ Special thanks go to the numerous individuals who have participated:
 - Patricia Saleeby, Bradley University
 - Raj Mahajan, CIMPAR, S.C. 
 - Rebecca Niitzel, Academy of Nutrition and Dietetics
+- Roberta Brooks  
 - Steve Buslovich, PointClickCare
 - Tina Wilkins, MITRE, PACIO Project Lead STU-1 and STU-2
 - Tim Shaffer

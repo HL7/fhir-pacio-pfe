@@ -1,5 +1,41 @@
 This page details changes made in newer versions of the PACIO Personal Functioning and Engagement (PFE) Implementation Guide.
 
+### STU3 Publication (version 3.0.0)
+
+#### What's new in Version 3.0.0
+
+* Add [Personal Functioning and Engagement Nutrition Intake Profile](StructureDefinition-pfe-nutrition-intake.html) and [Personal Functioning and Engagement Nutrition Product Profile](StructureDefinition-pfe-nutrition-product.html).
+
+The following changes were made as a result of comments received in the 3.0.0-ballot.
+
+#### Non-Compatible Changes
+
+None.
+
+#### Compatible, Substantive Changes
+
+* [FHIR-59667](https://jira.hl7.org/browse/FHIR-59667): Remove the PFE Device Type ValueSet, restore the base FHIR bindings for the DeviceRequest code and parameter code, and add device coding guidance. See the [Device Request Profile](StructureDefinition-pfe-device-request.html).
+* [FHIR-59666](https://jira.hl7.org/browse/FHIR-59666): Fix the survey category to the `survey` code and remove the PFE Survey Category ValueSet. See the [Single Observation Profile](StructureDefinition-pfe-observation-single.html) and [Collection Profile](StructureDefinition-pfe-collection.html).
+* [FHIR-59510](https://jira.hl7.org/browse/FHIR-59510): Clarify the Must Support and `hasMember` guidance and remove redundant guidance on `dataAbsentReason`. See the [Collection Profile](StructureDefinition-pfe-collection.html).
+* [FHIR-59018](https://jira.hl7.org/browse/FHIR-59018): Add the PFE Diagnostic Report Note Exchange profile to the [CapabilityStatement](CapabilityStatement-pacio-pfe-cap.html).
+* [FHIR-58812](https://jira.hl7.org/browse/FHIR-58812): List `Device.patient` under Must Support in the [Device Profile](StructureDefinition-pfe-device.html).
+* [FHIR-58761](https://jira.hl7.org/browse/FHIR-58761): Tag narrative conformance statements and publish a [Conformance Statement Summary](formal_specification.html#conformance-statement-summary) and a [Requirements resource](Requirements-fromNarrative.html).
+* [FHIR-58746](https://jira.hl7.org/browse/FHIR-58746): Add the [PFE Nutrition Intake Profile](StructureDefinition-pfe-nutrition-intake.html) and [PFE Nutrition Product Profile](StructureDefinition-pfe-nutrition-product.html) using the FHIR R5 cross-version extensions for R4.
+
+#### Non-Substantive Changes
+
+* [FHIR-59230](https://jira.hl7.org/browse/FHIR-59230): Bind the [AssistanceRequired extension](StructureDefinition-assistance-required.html) directly to the LOINC answer list LL4309-2 and remove the local PFE Assistance Required ValueSet.
+* [FHIR-59020](https://jira.hl7.org/browse/FHIR-59020): Remove relationship wording and the Group reference target from the [Additional Requester extension](StructureDefinition-pfe-device-request-additional-requester.html), and add CareTeam requester examples.
+* [FHIR-59017](https://jira.hl7.org/browse/FHIR-59017): Correct the supported profile versions in the [CapabilityStatement](CapabilityStatement-pacio-pfe-cap.html).
+* [FHIR-58813](https://jira.hl7.org/browse/FHIR-58813): Identify the base FHIR DeviceRequest resource and correct the name in the mandatory data elements guidance for the [Device Request Profile](StructureDefinition-pfe-device-request.html).
+* [FHIR-58764](https://jira.hl7.org/browse/FHIR-58764): Align the [STU3 ballot](#stu3-ballot-version-300-ballot) version-history format with the STU2 publication.
+* [FHIR-58763](https://jira.hl7.org/browse/FHIR-58763): Capitalize conformance keywords in the [Formal Specification](formal_specification.html).
+* [FHIR-58762](https://jira.hl7.org/browse/FHIR-58762): Remove the Table of Contents from the top-level menu.
+* [FHIR-58760](https://jira.hl7.org/browse/FHIR-58760): Add a [Credits section](index.html#credits) to the home page.
+* [FHIR-58759](https://jira.hl7.org/browse/FHIR-58759): Set the standards status of IG pages to Trial Use.
+* [FHIR-48279](https://jira.hl7.org/browse/FHIR-48279): Revise the [Device Request Profile](StructureDefinition-pfe-device-request.html) examples to show how devices support functioning and participation.
+* [FHIR-46759](https://jira.hl7.org/browse/FHIR-46759): Add previous, bottom, and next navigation controls to guide pages.
+
 ### STU3 Ballot (version 3.0.0-ballot)
 
 #### What's new in Version 3.0.0-ballot
