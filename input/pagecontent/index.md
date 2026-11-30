@@ -179,7 +179,7 @@ Special thanks go to the numerous individuals who have participated:
 - Leigh Ann Frick, ADVION
 - Lynda Hoeksema, MITRE/Aptive Resources, Content Lead STU-1 
 - Mary Anne Schultz, California State University, San Bernardino
-- Matt Elrod, Content Lead STU-2
+- Matt Elrod, Community Co-Lead STU1, STU-2
 - Michele Simler, Consultant
 - Michelle Ashafa, Academy of Nutrition and Dietetics
 - Monica Sampson, American Speech-Language-Hearing Association (ASHA)
