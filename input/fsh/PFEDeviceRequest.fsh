@@ -35,6 +35,8 @@ Description:    "The purpose of this profile is to facilitate exchange of inform
 * subject 1..1
 * subject only Reference($USCorePatient)
 * subject MS
+* subject ^type[0].targetProfile[0].extension.url = "http://hl7.org/fhir/StructureDefinition/elementdefinition-type-must-support"
+* subject ^type[0].targetProfile[0].extension.valueBoolean = true
 * subject ^short = "Patient"
 * subject ^definition = "The patient for whom the device is being requested."
 
@@ -49,9 +51,13 @@ Description:    "The purpose of this profile is to facilitate exchange of inform
     - Wheeled walker: HCPCS E0143 “Walker, folding, wheeled, adjustable or fixed height” 
     - Hot or cold pack: HCPCS A9273 “Cold or hot fluid bottle, ice cap or collar, heat and/or cold wrap, any type” 
 """
-* codeCodeableConcept from $FHIRDeviceType (example)
-* codeCodeableConcept MS
-* codeReference only Reference(PFEDevice)
+* code[x] only CodeableConcept or Reference(PFEDevice)
+* code[x] from $FHIRDeviceKind (preferred)
+* code[x] MS
+* code[x] ^type[0].extension.url = "http://hl7.org/fhir/StructureDefinition/elementdefinition-type-must-support"
+* code[x] ^type[0].extension.valueBoolean = true
+* code[x] ^type[1].extension.url = "http://hl7.org/fhir/StructureDefinition/elementdefinition-type-must-support"
+* code[x] ^type[1].extension.valueBoolean = true
 
 * parameter MS 
 * parameter ^short = "Parameter(s) for device"
@@ -120,6 +126,9 @@ Description:    "The purpose of this profile is to facilitate exchange of inform
 
 
 * requester MS
+* requester only Reference($USCorePractitioner or $USCorePractitionerRole or $USCoreOrganization or $USCoreDeviceProfile)
+* requester ^type[0].targetProfile[0].extension.url = "http://hl7.org/fhir/StructureDefinition/elementdefinition-type-must-support"
+* requester ^type[0].targetProfile[0].extension.valueBoolean = true
 * requester.extension contains PFEDeviceRequestAdditionalRequester named additional-requester 0..1
 * requester.extension[additional-requester] ^short = "Cross-version extension for R6 requester targets not supported in R4."
 * requester.extension[additional-requester] ^definition = "Carries DeviceRequest.requester when the requester is a CareTeam, Group, Patient, or RelatedPerson, which are allowed in FHIR R6 but not in FHIR R4."
@@ -136,6 +145,7 @@ Description:    "The purpose of this profile is to facilitate exchange of inform
 * priority MS
 * status MS
 * status 1..1
+* intent MS
 * insurance MS
 * insurance only Reference($PASCoverage or $PASClaimResponse)
 * supportingInfo ^comment = """

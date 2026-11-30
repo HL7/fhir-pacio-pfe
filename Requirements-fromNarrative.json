@@ -16,6 +16,10 @@
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom",
         "valueCanonical" : "http://hl7.org/fhir/us/pacio-pfe/ImplementationGuide/hl7.fhir.us.pacio-pfe"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-conformance-derivedFrom",
+        "valueCanonical" : "http://hl7.org/fhir/us/pacio-pfe/ImplementationGuide/hl7.fhir.us.pacio-pfe"
       }]
     }
   },
@@ -134,7 +138,7 @@
   {
     "key" : "CONF-13",
     "conformance" : ["MAY"],
-    "requirement" : "FHIR R4 DeviceRequest.requester allows Device, Practitioner, PractitionerRole, and Organization. FHIR R6 DeviceRequest.requester also allows CareTeam, Group, Patient, and RelatedPerson. Implementer **MAY** use the [additional-requester](StructureDefinition-pfe-device-request-additional-requester.html) extension for these additional requester types added in FHIR R6."
+    "requirement" : "Implementers **MAY** use the [additional-requester](StructureDefinition-pfe-device-request-additional-requester.html) extension for the additional requester types allowed in FHIR R6 (CareTeam, Group, Patient, and RelatedPerson)."
   },
   {
     "key" : "CONF-14",

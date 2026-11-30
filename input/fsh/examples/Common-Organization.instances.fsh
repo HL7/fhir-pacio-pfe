@@ -7,9 +7,10 @@ Description: "Example Organization: Neuro Care INC."
 
 
 Instance: PFEIG-Org-01
-InstanceOf: Organization
+InstanceOf: $USCoreOrganization
 Description: "Example Organization: San Antonio General Hospital"
 * name = "San Antonio General Hospital"
+* active = true
 
 
 Instance: PFEIG-provider-org-01
@@ -25,9 +26,10 @@ Description: "Example Organization: Sky Harbor Home Health Services"
 
 
 Instance: PFEIG-Org-02
-InstanceOf: Organization
+InstanceOf: $USCoreOrganization
 Description: "Example Organization: Happy Nursing Facility"
 * name = "Happy Nursing Facility"
+* active = true
 
 
 Instance: PFEIG-Org-Primary-Care-Michigan

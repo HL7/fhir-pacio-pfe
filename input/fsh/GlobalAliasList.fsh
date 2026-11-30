@@ -16,7 +16,7 @@ Alias: $FHIRTypes = http://hl7.org/fhir/fhir-types
 // NOTE: use a value set (not code system) when binding a field
 Alias: $SDOHCCValueSetObservationMethod = http://hl7.org/fhir/us/sdoh-clinicalcare/ValueSet/SDOHCC-ValueSetObservationMethod
 Alias: $ServiceDeliveryLocationRoleType = http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType
-Alias: $FHIRDeviceType = http://hl7.org/fhir/ValueSet/device-type
+Alias: $FHIRDeviceKind = http://hl7.org/fhir/ValueSet/device-kind
 Alias: $LoincAssistanceRequired = http://loinc.org/vs/LL4309-2
 
 // Misc

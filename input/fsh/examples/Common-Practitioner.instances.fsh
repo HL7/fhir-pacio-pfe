@@ -72,8 +72,10 @@ Description: "Example Practitioner: Daniel Granger"
 
 
 Instance: PFEIG-Practitioner-RonMarble
-InstanceOf: Practitioner
+InstanceOf: $USCorePractitioner
 Description: "Example Practitioner: Ron Marble"
+* identifier.system = "http://example.org/practitioner-identifiers"
+* identifier.value = "ron-marble"
 * name.given = "Ron"
 * name.family = "Marble"
 * name.text = "Ron Marble"
@@ -94,8 +96,10 @@ Description: "Example Practitioner: Sally Smith"
 
 
 Instance: PFEIG-Practitioner-JennyGlass
-InstanceOf: Practitioner
+InstanceOf: $USCorePractitioner
 Description: "Example Practitioner: Jenny Glass"
+* identifier.system = "http://example.org/practitioner-identifiers"
+* identifier.value = "jenny-glass"
 * name.given = "Jenny"
 * name.family = "Glass"
 * name.text = "Jenny Glass"

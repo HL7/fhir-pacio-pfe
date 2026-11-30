@@ -111,24 +111,28 @@ Description: "Example Practitioner Role: Audiologist"
 
 
 Instance: PFEIG-Role-SLP-JennyGlass
-InstanceOf: PractitionerRole
+InstanceOf: $USCorePractitionerRole
 Description: "Example Practitioner Role: Speech and language therapist"
 * code = http://snomed.info/sct#159026005 "Speech and language therapist"
 * active = true
 * practitioner = Reference(PFEIG-Practitioner-JennyGlass)
 * organization = Reference(PFEIG-Org-01)
 * location = Reference(PFEIG-Org-Loc-01)
+* telecom.system = #phone
+* telecom.value = "210-555-0110"
 
 
 
 Instance: PFEIG-Role-SNFPT-RonMarble
-InstanceOf: PractitionerRole
+InstanceOf: $USCorePractitionerRole
 Description: "Example Practitioner Role: SNF physical therapist"
 * code = http://snomed.info/sct#36682004 "Physiotherapist"
 * active = true
 * practitioner = Reference(PFEIG-Practitioner-RonMarble) "Ron Marble"
 * organization = Reference(PFEIG-Org-02) "Happy Nursing Facility"
 * location = Reference(PFEIG-Org-Loc-02)
+* telecom.system = #phone
+* telecom.value = "210-555-0111"
 
 
 
