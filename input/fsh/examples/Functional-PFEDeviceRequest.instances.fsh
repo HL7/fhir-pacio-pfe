@@ -8,7 +8,8 @@ Usage: #example
 * basedOn = Reference(PFEIG-ServiceRequest-SNFDischargePTRefer)
 * priorRequest = Reference(PFEIG-DeviceRequest-Wheelchair)
 * subject = Reference(PFEIG-patientBSJ1)
-* codeCodeableConcept = $HCPCS#E0143 "Walker, folding, wheeled, adjustable or fixed height"
+* codeCodeableConcept.coding[+] = $HCPCS#E0143 "Walker, folding, wheeled, adjustable or fixed height"
+* codeCodeableConcept.coding[+] = $SCT#1256015006 "Basic foldable wheeled walker"
 * parameter.code = http://snomed.info/sct#103355008
 * parameter.valueQuantity = 21 '[in_i]' "inches"
 * occurrenceDateTime = "2024-07-18"

@@ -87,8 +87,6 @@ menu:
     Underlying Technologies: underlying_technologies.html
   Domain Support: domains.html
   FHIR Artifacts:
-    Global Profiles: artifacts.html#global-profiles
-    Terminology Parameters: artifacts.html#terminology-parameters
     Artifacts Table: artifacts.html#artifacts-table
   Downloads: downloads.html
   Version History: version_history.html
