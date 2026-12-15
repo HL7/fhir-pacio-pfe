@@ -10,7 +10,7 @@ The following changes were made as a result of comments received in the 3.0.0-ba
 
 #### Non-Compatible Changes
 
-None.
+* [FHIR-60055](https://jira.hl7.org/browse/FHIR-60055): Align the [PFE Device Request Profile](StructureDefinition-pfe-device-request.html) with the new US Core DeviceRequest Profile in US Core v10.0.0-ballot.
 
 #### Compatible, Substantive Changes
 
