@@ -55,6 +55,3 @@ US FHIR Usage rules require that all profiles on NutritionOrder derive from the 
 # 3-13 Error: IG Publisher 3.0.8 generate incorrect <h4> tag. Zulip thread: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20Publisher.203.2E0.2E8.20generate.20incorrect.20.3Ch4.3E.20tag
 The page skips a heading level: <h4> 'SHALL Support the Following Implementation Guides' (id=shallIGs) follows <h2> 'CapabilityStatement: Personal Functioning and Engagement ...' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
 
-# 3-14 Error: IG publisher v3.0.8 gets error on R5_to_R4 FHIR resource. Zulip thread:  https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20publisher.20v3.2E0.2E8.20gets.20error.20on.20R5_to_R4.20FHIR.20resource
-Error converting pacakge to R4B: The resource NutritionIntake cannot be converted from RN to R4B
-The link '../package.r4b.tgz' for "R4B (hl7.fhir.us.pacio-pfe.r4b)" cannot be resolved
