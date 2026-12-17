@@ -20,26 +20,26 @@ The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValue
 # 2-5 Information: This message is inherited from US Core ServiceRequest profile (v9.0.0)
 Reference to draft ValueSet http://hl7.org/fhir/ValueSet/servicerequest-category|4.0.1 from active ValueSet http://hl7.org/fhir/us/core/ValueSet/us-core-servicerequest-category|9.0.0
 
-# 3-2 Warning: The capabilitystatement-search-parameter-combination extension has open slicing. The nested capabilitystatement-expectation extension explicitly declares that extension as an allowed context. The generic slice message is therefore expected; see FHIR-12419.
+# 3-02 Warning: The capabilitystatement-search-parameter-combination extension has open slicing. The nested capabilitystatement-expectation extension explicitly declares that extension as an allowed context. The generic slice message is therefore expected; see FHIR-12419.
 This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/capabilitystatement-search-parameter-combination|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
 
-# 3-4 Information: IG Publisher does not validate LOINC Code for performance reasons
+# 3-04 Information: IG Publisher does not validate LOINC Code for performance reasons
 Source Code System http://loinc.org is only supported on the terminology server, so the source codes are not validated for performance reasons	
 
-# 3-5 Information: pin-multiple/pin-all deliberately version-pins canonical references to artifacts defined by this IG.
+# 3-05 Information: pin-multiple/pin-all deliberately version-pins canonical references to artifacts defined by this IG.
 Pinned the version of %
 
-# 3-6 Information: PFE domain category slices intentionally use ICF codes in addition to the required US Core category slice. Suppress only the inherited US Core preferred-binding information messages for ICF codings.
+# 3-06 Information: PFE domain category slices intentionally use ICF codes in addition to the required US Core category slice. Suppress only the inherited US Core preferred-binding information messages for ICF codings.
 None of the codings provided are in the value set 'US Core Simple Observation Category' (http://hl7.org/fhir/us/core/ValueSet/us-core-simple-observation-category|9.0.0), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/sid/icf%
 None of the codings provided are in the value set 'Observation Category Codes' (http://hl7.org/fhir/ValueSet/observation-category|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org/fhir/sid/icf#b2)
 
-# 3-7 Information: PAS Coverage.relationship has an optional slice using the X12 value set. This example uses SubscriberRelationshipCodes, the extensible value set defined by the parent FHIR Coverage resource.
+# 3-07 Information: PAS Coverage.relationship has an optional slice using the X12 value set. This example uses SubscriberRelationshipCodes, the extensible value set defined by the parent FHIR Coverage resource.
 This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-pas/StructureDefinition/profile-coverage|2.2.1 (this may not be a problem, but you should check that it's not intended to match a slice)
 
-# 3-8 Information: This explanatory use of the FHIR conformance verbs is not a conformance requirement.
+# 3-08 Information: This explanatory use of the FHIR conformance verbs is not a conformance requirement.
 The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'This section defines additional requirements and guidance relevant to this IG as a whole. The FHIR Conformance Rules define the conformance verbs — SHALL, SHOULD, and MAY — used in this IG.'
 
-# 3-9 Warning: These two SNOMED CT codes were copied from the FHIR R5 ClinicalImpression Status Reason ValueSet to restore the example binding on NutritionIntake.statusReason. Retain them to preserve the R5 value-set membership.
+# 3-09 Warning: These two SNOMED CT codes were copied from the FHIR R5 ClinicalImpression Status Reason ValueSet to restore the example binding on NutritionIntake.statusReason. Retain them to preserve the R5 value-set membership.
 The concept '397709008' has a status of inactive and its use should be reviewed
 The concept '105480006' has a status of inactive and its use should be reviewed
 
@@ -55,3 +55,5 @@ US FHIR Usage rules require that all profiles on NutritionOrder derive from the 
 # 3-13 Error: IG Publisher 3.0.8 generate incorrect <h4> tag. Zulip thread: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20Publisher.203.2E0.2E8.20generate.20incorrect.20.3Ch4.3E.20tag
 The page skips a heading level: <h4> 'SHALL Support the Following Implementation Guides' (id=shallIGs) follows <h2> 'CapabilityStatement: Personal Functioning and Engagement ...' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
 
+# 3-14 Info: IG Publisher 3.0.11 incorrectly identify the SHALL keyword in .ai.html https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Publisher.203.2E0.2E11.20reports.20dangling.20SHALL.20in.20ai.2Ehtml.20page
+The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: ''
